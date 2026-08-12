@@ -1,0 +1,57 @@
+[
+  {
+    "filename": "AWS_SCREENS.docx",
+    "chunk_id": 0,
+    "text": "AWS Integration\nIn your AWS S3 account we have created a folder called ‘ragcloud’ which you can see in below screen and whatever file you upload from the application will be saved into this AWS folder.\nRun the project in old ways only and once you execute file upload option then you can see that file will be saved inside AWS ‘ragcloud’ folder.\nIn above screen selecting and uploading ‘myfile.txt’ file and then click on ‘Open and submit’ button to upload that file AWS and get below page"
+  },
+  {
+    "filename": "AWS_SCREENS.docx",
+    "chunk_id": 1,
+    "text": "In above screen document successfully uploaded and now can check that file in AWS account in below screen\nIn above screen in ‘ragcloud’ bucket can see ‘myfile.txt’ file saved and similarly you can upload document from your application and will get saved in above AWS account.\nSearch and text generator modules you can run same as old module\nInstall below package by using this command\npip install boto3==1.33.13\npip install botocore==1.33.13"
+  },
+  {
+    "filename": "database.txt",
+    "chunk_id": 0,
+    "text": "create database rag;\nuse rag;\ncreate table register(username varchar(50) primary key,\npassword varchar(50),\ncontact_no varchar(20),\nemail varchar(70),\naddress varchar(80));\ncreate table documents(username varchar(50),\ndocument_name varchar(300),\nupload_date varchar(30));"
+  },
+  {
+    "filename": "journel title.txt",
+    "chunk_id": 0,
+    "text": "Context-Driven Document Information Access System"
+  },
+  {
+    "filename": "libraryapp.txt",
+    "chunk_id": 0,
+    "text": "create database rag;\nuse rag;\ncreate table register(username varchar(50) primary key,\npassword varchar(50),\ncontact_no varchar(20),\nemail varchar(70),\naddress varchar(80));\ncreate table documents(username varchar(50),\ndocument_name varchar(300),\nupload_date varchar(30));"
+  },
+  {
+    "filename": "rag.txt",
+    "chunk_id": 0,
+    "text": "what is rag file?\nthis is my project"
+  },
+  {
+    "filename": "rag.txt",
+    "chunk_id": 1,
+    "text": "In propose work we are utilizing cloud services and Large Language Model called RAG (Retrieval-Augmented Generation) for efficient data retrieval. RAG model can be used to search document with high accuracy and can be utilized to generate text. Existing techniques will not utilize entire NLP vocabulary and other processing techniques like stemming, stop words removal, document weightage, lemmatization which will affect accurate document retrieval and may reduce accuracy."
+  },
+  {
+    "filename": "requirements.txt",
+    "chunk_id": 0,
+    "text": "pip install numpy==1.21.6\npip install Django==2.1.7\npip install PyMySQL==0.9.3\npip install torch==1.13.1\npip install torchvision==0.14.1\npip install transformers==4.30.2\npip install faiss-cpu==1.7.4\npip install sentence-transformers==2.2.2\npip install sentencepiece==0.1.96\npip install boto3==1.33.13\npip install botocore==1.33.13"
+  },
+  {
+    "filename": "sampletext.txt",
+    "chunk_id": 0,
+    "text": "welcome to python world"
+  },
+  {
+    "filename": "test.txt",
+    "chunk_id": 0,
+    "text": "from transformers import pipeline\ndef generate_story(prompt):\ncontext = r\"\"\"The capital of india is delhi. and the capital of Japan is tokyo. Task decomposition is a random variable. An apple is a fruit.\nModi is the prime minister of india.\n\"\"\"\ngenerator = pipeline('question-answering', model=\"distilbert/distilbert-base-uncased-distilled-squad\")\nstory = generator(question=prompt, context=context)\nreturn story\nprint(generate_story(\"what is capital of india\"))"
+  },
+  {
+    "filename": "test.txt",
+    "chunk_id": 1,
+    "text": "print(generate_story(\"what is apple\"))\nprint(generate_story(\"what is capital of Japan\"))\nprint(generate_story(\"who is modi\"))"
+  }
+]
